@@ -52,6 +52,8 @@ The goal of this repo is to gather all tips / resources / libraries we use to de
 
 [Shopify Theme Inspector for Chrome](https://chrome.google.com/webstore/detail/shopify-theme-inspector-f/fndnankcflemoafdeboboehphmiijkgp)
 
+[shopify-scripttag-audit](https://github.com/carthagesys/shopify-scripttag-audit) - Zero-dependency MIT CLI for auditing legacy `asyncLoad` ScriptTags ahead of March 1, 2027 (outputs JSON, CSV, MD, and PDF).
+
 ## Events
 
 [Shopify Town Hall](https://events.shopify.com/partnertownhall) - Shopify Partner Town Hall is a virtual event where partners and developers can hear directly from Shopify product teams on the latest releases and updates.
